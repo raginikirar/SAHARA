@@ -1,5 +1,9 @@
 # SΛHΛRΛ
 
+<p align="center">
+  <img src="Image Jul 10, 2026, 04_57_22 PM.png" width="220">
+</p>
+
 ### An AI Companion Whose Memories Belong to You.
 
 SΛHΛRΛ is more than an AI chatbot—it's a lifelong AI companion.
